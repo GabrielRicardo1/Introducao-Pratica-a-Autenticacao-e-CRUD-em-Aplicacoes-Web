@@ -113,14 +113,14 @@ Basicamente, ele prepara o banco de dados e preenche com informações iniciais 
 [
     {
       "name": "paciente 0",
-      "email": "cobaia@gmail.com",
+      "email": "cobaia@exemplo.com",
       "username": "coutinho",
       "password": "senha"
     },
     
     {
       "name": "lacaio panguão",
-      "email": "lacaio@gmail.com",
+      "email": "lacaio@exemplo.com",
       "username": "lacaio",
       "password": "senha"
     }
